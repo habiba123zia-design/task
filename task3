@@ -1,0 +1,15 @@
+the_password =int(input("Enter the password: "))
+the_password = 1234
+check_balance = 50000
+if the_password == 1234:
+    option=input("withdraw or check balance: ")
+    if option == "check balance":
+        print(f"your balance is:{check_balance}")
+    elif option =="withdraw":
+        amount=int(input("Enter the amount to withdraw: "))    
+        if amount>check_balance:
+            print("Sorry, your balance is not enough")
+        elif amount<=check_balance:
+          print(f"The operation was completed successfully.The remaining balance is:{check_balance-amount}")
+else:
+    print("sorry the password is wrong,the opreration is refused")          
