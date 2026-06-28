@@ -1,0 +1,7 @@
+master=input("are you a master in python? (yes/no)")
+experience=int(input("how many years of experience do you have?"))
+degree=input("do you have a degree in cs or completed a camp program? (yes/no)")
+if master.lower() == "yes" and experience >=2 or degree.lower() == "yes":
+    print(" congratulations! You have been accepted for the next stage of interviews ")
+else:
+    print("Sorry, your current qualifications do not match the job requirements")
